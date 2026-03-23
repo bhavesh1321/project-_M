@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "191556261372",
+    "project_id": "virtostick",
+    "storage_bucket": "virtostick.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:191556261372:android:352fbc0f3078d14ee68e79",
+        "android_client_info": {
+          "package_name": "com.example.virtual_joystick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnjrBJkT66Hx07OpfIgP3Aj5590EJ17Nk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,78 @@
+name: virtual_joystick
+description: Universal Virtual Joystick Generator & Operator — VirtoStick
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Firebase & Auth ──────────────────────────────────────────
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  google_sign_in: ^6.2.1
+  cloud_firestore: ^5.4.4
+  firebase_analytics: ^11.6.0
+  firebase_crashlytics: ^4.3.10
+
+  # ── State Management ─────────────────────────────────────────
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # ── Navigation ───────────────────────────────────────────────
+  go_router: ^14.2.7
+
+  # ── Data Models (code generation) ────────────────────────────
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # ── Local Storage ────────────────────────────────────────────
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.2
+
+  # ── Bluetooth ────────────────────────────────────────────────
+  flutter_bluetooth_serial: ^0.4.0
+  flutter_blue_plus: ^1.32.12
+
+  # ── UI & UX ──────────────────────────────────────────────────
+  flutter_screenutil: ^5.9.3
+  lottie: ^3.1.2
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  gap: ^3.0.1
+
+  # ── Utilities ────────────────────────────────────────────────
+  permission_handler: ^11.3.1
+  package_info_plus: ^8.0.2
+  intl: ^0.19.0
+  uuid: ^4.4.2
+  logger: ^2.4.0
+
+  # ── Monetization (Sprint 5) ──────────────────────────────────
+  # purchases_flutter: ^7.x   ← Uncomment in Sprint 5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.12
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.3.9
+  hive_generator: ^2.0.1
+  mockito: ^5.4.4
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/boards/
+    - assets/icons/
